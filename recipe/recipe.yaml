@@ -1,5 +1,5 @@
 context:
-  version: "0.51.0"
+  version: "0.52.0"
 
 package:
   name: cargo-semver-checks
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/obi1kenobi/cargo-semver-checks/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 32216d934a20c41bc59763e718c990b4b03cd12a0b12206534037c8a68332bf6
+  sha256: ff90a883a7e05cef19b7c5f63bf5f29a96620d0f67457953a7d2c02ced5aa7d3
 
 build:
   number: 0
